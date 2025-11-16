@@ -1,0 +1,102 @@
+
+.galeriaproducto .ph {
+    background: url('../img/textura.PNG');
+    width: 100%;
+    padding: 40px;
+  }
+  
+  
+  .galeriaproducto .ph .bebidas,
+  .galeriaproducto .ph .snacks,
+  .galeriaproducto .ph .polirubro,
+  .galeriaproducto .ph .ferreteria,
+  .galeriaproducto .ph .chocolate,
+  .galeriaproducto .ph .quesos,
+  .galeriaproducto .ph .embutidos,
+  .galeriaproducto .ph .leche,
+  .galeriaproducto .ph .snacks,
+  .galeriaproducto .ph .shampoo{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 30px;
+    
+  }
+  
+  .galeriaproducto .ph .bebidas    .foto,
+  .galeriaproducto .ph .snacks         .foto,
+  .galeriaproducto .ph .polirubro .foto,
+  .galeriaproducto .ph .ferreteria       .foto,
+  .galeriaproducto .ph .chocolate   .foto,
+  .galeriaproducto .ph .quesos      .foto,
+  .galeriaproducto .ph .embutidos   .foto,
+  .galeriaproducto .ph .leche       .foto,
+  .galeriaproducto .ph .snacks      .foto,
+  .galeriaproducto .ph .shampoo     .foto{
+    width: 16%;
+    margin-bottom: 20px;
+    
+  }
+  
+  .galeriaproducto .ph .bebidas    .foto img,
+  .galeriaproducto .ph .snacks         .foto img,
+  .galeriaproducto .ph .polirubro .foto img,
+  .galeriaproducto .ph .ferreteria       .foto img,
+  .galeriaproducto .ph .chocolate   .foto img,
+  .galeriaproducto .ph .quesos      .foto img,
+  .galeriaproducto .ph .embutidos   .foto img,
+  .galeriaproducto .ph .leche       .foto img,
+  .galeriaproducto .ph .snacks      .foto img,
+  .galeriaproducto .ph .shampoo     .foto img{
+    width: 100%;
+    vertical-align: top;
+    border-radius: 3px;
+    opacity: 1;
+    
+  }
+ 
+  
+  .galeriaproducto .ph .bebidas     h2,
+  .galeriaproducto .ph .snacks          h2,
+  .galeriaproducto .ph .polirubro  h2,
+  .galeriaproducto .ph .ferreteria        h2,
+  .galeriaproducto .ph .chocolate    h2,
+  .galeriaproducto .ph .quesos       h2,
+  .galeriaproducto .ph .embutidos    h2,
+  .galeriaproducto .ph .leche        h2,
+  .galeriaproducto .ph .snacks       h2,
+  .galeriaproducto .ph .shampoo      h2{
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    
+  }
+  
+  .foto img:hover{
+    transform: scale(1);
+    border: 4px solid rgb(0, 0, 0);
+    
+}
+        
+.foto {
+  height: 90%;
+  
+}
+
+.foto img{
+  
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  transition:800ms;
+}
+
+.Precio {
+ text-align: center;
+ font-style: italic;
+ font-size: 25px;
+ font-weight: bold;
+ 
+}
